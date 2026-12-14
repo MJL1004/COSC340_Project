@@ -7,7 +7,7 @@ Systems Programming Group Project: C and x86-64 assembly implementations of the 
 | Member | Responsibilities |
 |---|---|
 | Marcel | _e.g., C implementation (`src/main.c`)_ |
-| _Name 2_ | _e.g., Assembly implementation (`src/main.s`)_ |
+| _Alexander_ | _e.g., Pseduo code |
 | _Waldine_ | _e.g., Testing and comparison of C vs. assembly output_ |
 | _Name 4_ | _e.g., Report, bit diagram, and demo recording_ |
 
