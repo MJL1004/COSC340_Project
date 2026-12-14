@@ -1,4 +1,4 @@
-# Project 3: Network Header Flag Decoder (x86-64 assembly, AT&T syntax)
+# Project 3: Network Header Flag Decoder
 # Build: gcc -no-pie -g main.s -o project_asm
 #
 # Register use (all callee-saved, so they survive printf/scanf/putchar):
@@ -103,7 +103,7 @@ flag_loop:
         cmpq    $5, %r12
         jb      flag_loop               # unsigned: repeat while i < 5
 
-        # ---- reserved bits 7..5 shifted down ----
+        # ---- reserved bits 5-7 shifted down ----
         movq    %rbx, %rsi
         shrq    $5, %rsi
         andq    $7, %rsi

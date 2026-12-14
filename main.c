@@ -1,11 +1,6 @@
 /*
  * Project 3: Network Header Flag Decoder (C version)
  * Build: gcc -std=c11 -Wall -Wextra -O0 -g main.c -o project_c
- *
- * Bit layout of the 8-bit status byte:
- *   bit: 7 6 5 | 4        | 3     | 2          | 1         | 0
- *        reserved| PRIORITY | ERROR | RETRANSMIT | ENCRYPTED | LINK_UP
- *
  * Bits are extracted with AND and right shift only (no / or %).
  */
 #include <stdio.h>
@@ -16,10 +11,10 @@ typedef struct {
     unsigned int retransmit;
     unsigned int error;
     unsigned int priority;
-    unsigned int reserved;   /* bits 7..5 shifted down: 0..7 */
+    unsigned int reserved;   /* bits 5-7 shifted down: 0..7 */
 } Flags;
 
-/* Step 1: flag extraction (masks and shifts only). */
+/* Step 1: flag extraction */
 static Flags decode_flags(unsigned int value)
 {
     Flags f;
@@ -32,13 +27,13 @@ static Flags decode_flags(unsigned int value)
     return f;
 }
 
-/* Step 2: alert decision, kept separate for easier testing. */
+/* Step 2: alert decision */
 static int should_alert(const Flags *f)
 {
     return (f->error == 1u) || (f->link_up == 0u);
 }
 
-/* Extra credit: print the byte as 8 binary digits without a library. */
+/* Step 3: print the byte as 8 binary digits without a library. */
 static void print_binary(unsigned int value)
 {
     for (int i = 7; i >= 0; i--)

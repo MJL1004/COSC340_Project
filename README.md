@@ -6,7 +6,7 @@ Systems Programming Group Project: C and x86-64 assembly implementations of the 
 
 | Member | Responsibilities |
 |---|---|
-| _Name 1_ | _e.g., C implementation (`src/main.c`)_ |
+| Marcel | _e.g., C implementation (`src/main.c`)_ |
 | _Name 2_ | _e.g., Assembly implementation (`src/main.s`)_ |
 | _Waldine_ | _e.g., Testing and comparison of C vs. assembly output_ |
 | _Name 4_ | _e.g., Report, bit diagram, and demo recording_ |
@@ -149,4 +149,4 @@ Both programs were run on each input and their outputs compared; they were ident
 
 - Input must be a single decimal integer; hexadecimal or binary input is not accepted.
 - Only the first value on the input is read; extra tokens are ignored.
-- Output formatting is identical between versions by design. If you change the wording in one file, change the other to match.
+- Output formatting is identical between both the C version and the assembly version.
