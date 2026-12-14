@@ -6,10 +6,10 @@ Systems Programming Group Project: C and x86-64 assembly implementations of the 
 
 | Member | Responsibilities |
 |---|---|
-| Marcel | _e.g., C implementation (`src/main.c`)_ |
-| _Alexander_ | _e.g., Pseduo code |
-| _Waldine_ | _e.g., Testing and comparison of C vs. assembly output_ |
-| _Name 4_ | _e.g., Report, bit diagram, and demo recording_ |
+| Marcel | C & Assembly implementation (`src/main.c`, 'src/main.s') |
+| Alexander | Pseduo code |
+| Waldine | Testing and comparison of C vs. assembly output |
+| Name 4 | Report, bit diagram, and demo recording |
 
 _Replace the placeholders above with your group's actual names and roles._
 
